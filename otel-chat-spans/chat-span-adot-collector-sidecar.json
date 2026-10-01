@@ -1,0 +1,65 @@
+{
+  "resource": {
+    "attributes": {
+      "cloud.provider": "aws"
+    }
+  },
+  "traceId": "1d1d1ef4b5543060d7aaf87a3979bd8a",
+  "spanId": "942a1ace64fe4aa6",
+  "parentSpanId": "714f00387ff1dda5",
+  "name": "chat inception/mercury-2.5",
+  "kind": "CLIENT",
+  "startTimeUnixNano": 1790839594162000000,
+  "endTimeUnixNano": 1790839595513000000,
+  "durationNano": 1351000064,
+  "attributes": {
+    "aws.local.service": "UnknownService",
+    "mastra.metadata.runId": "44daf7fa-d8d4-4846-840a-24401d6c50a2",
+    "aws.remote.resource.identifier": "inception/mercury-2.5",
+    "aws.xray.throttle": false,
+    "gen_ai.agent.name": "yy-awsxray",
+    "gen_ai.response.model": "inception/mercury-2.5",
+    "mastra.completion_start_time": "2026-10-01T07:26:35.500Z",
+    "gen_ai.provider.name": "openrouter",
+    "aws.local.environment": "generic:default",
+    "aws.remote.operation": "UnknownRemoteOperation",
+    "gen_ai.response.id": "gen-1790839594-upA4JpPZpuCZoTCJ09dB",
+    "aws.local.operation": "UnmappedOperation",
+    "aws.span.kind": "CLIENT",
+    "aws.xray": {
+      "auto_instrumentation": false,
+      "sdk_version": "1.3.9",
+      "sdk": "@mastra/otel-exporter for nodejs"
+    },
+    "gen_ai.response.finish_reasons": "[\"stop\"]",
+    "gen_ai.request.model": "inception/mercury-2.5",
+    "gen_ai.output.messages": "[{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"\\n\\nDespite a smooth launch, the on-call team was woken by noisy alerts.\"}]}]",
+    "aws.xray.fault": false,
+    "gen_ai.usage.cache_creation.input_tokens": 0,
+    "gen_ai.agent.id": "yy-awsxray",
+    "gen_ai.usage.reasoning_tokens": 531,
+    "gen_ai.input.messages": "[{\"role\":\"system\",\"parts\":[{\"type\":\"text\",\"content\":\"Summarise the user text in one sentence.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"The launch went smoothly but on-call was woken by noisy alerts.\"}]}]",
+    "telemetry.extended": "true",
+    "gen_ai.usage.output_tokens": 549,
+    "aws.genai.span_kind": "LLM",
+    "aws.remote.service": "UnknownRemoteService",
+    "mastra.span.type": "model_generation",
+    "aws.remote.resource.type": "GenAI::Model",
+    "gen_ai.operation.name": "chat",
+    "gen_ai.usage.input_tokens": 49,
+    "aws.genai.token_count_total": 598,
+    "aws.xray.error": false,
+    "PlatformType": "Generic",
+    "gen_ai.usage.cache_read.input_tokens": 0
+  },
+  "status": {
+    "code": "UNSET"
+  },
+  "_aws": {
+    "xray": {
+      "name": "chat inception/mercury-2.5",
+      "namespace": "remote",
+      "type": "subsegment"
+    }
+  }
+}

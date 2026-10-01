@@ -1,0 +1,60 @@
+{
+  "resource": {
+    "attributes": {
+      "aws.service.type": "gen_ai_agent",
+      "telemetry.sdk.language": "nodejs",
+      "service.name": "yy-module",
+      "telemetry.sdk.version": "2.8.0",
+      "telemetry.auto.version": "0.13.0-aws",
+      "telemetry.sdk.name": "opentelemetry"
+    }
+  },
+  "scope": {
+    "name": "@mastra/otel-bridge",
+    "version": "1.0.0"
+  },
+  "traceId": "6abe0b18d7a0257cf2db8095cee6c5d7",
+  "spanId": "9a3229a08471a6a4",
+  "parentSpanId": "c33ebdfe062e0017",
+  "flags": 257,
+  "name": "chat inception/mercury-2.5",
+  "kind": "CLIENT",
+  "startTimeUnixNano": 1790839576085000000,
+  "endTimeUnixNano": 1790839578047000000,
+  "durationNano": 1962000000,
+  "attributes": {
+    "aws.local.service": "yy-module",
+    "mastra.metadata.runId": "48720ede-bcdd-452f-8ea0-8b57c310aa5a",
+    "aws.remote.resource.identifier": "inception/mercury-2.5",
+    "gen_ai.agent.name": "yy-module",
+    "gen_ai.response.model": "inception/mercury-2.5",
+    "mastra.completion_start_time": "2026-10-01T07:26:18.034Z",
+    "gen_ai.provider.name": "openrouter",
+    "aws.local.environment": "generic:default",
+    "aws.remote.operation": "UnknownRemoteOperation",
+    "gen_ai.response.id": "gen-1790839576-9fTjkDKSjzUS2ktdziUU",
+    "aws.local.operation": "UnmappedOperation",
+    "aws.span.kind": "CLIENT",
+    "gen_ai.response.finish_reasons": "[\"stop\"]",
+    "gen_ai.request.model": "inception/mercury-2.5",
+    "gen_ai.output.messages": "[{\"role\":\"assistant\",\"parts\":[{\"type\":\"text\",\"content\":\"\\n\\nDespite a smooth launch, noisy alerts woke the on-call team.\"}]}]",
+    "gen_ai.usage.cache_creation.input_tokens": 0,
+    "gen_ai.usage.reasoning_tokens": 543,
+    "gen_ai.agent.id": "yy-module",
+    "gen_ai.input.messages": "[{\"role\":\"system\",\"parts\":[{\"type\":\"text\",\"content\":\"Summarise the user text in one sentence.\"}]},{\"role\":\"user\",\"parts\":[{\"type\":\"text\",\"content\":\"The launch went smoothly but on-call was woken by noisy alerts.\"}]}]",
+    "telemetry.extended": "true",
+    "gen_ai.usage.output_tokens": 558,
+    "aws.genai.span_kind": "LLM",
+    "aws.remote.service": "UnknownRemoteService",
+    "mastra.span.type": "model_generation",
+    "aws.remote.resource.type": "GenAI::Model",
+    "gen_ai.operation.name": "chat",
+    "gen_ai.usage.input_tokens": 49,
+    "aws.genai.token_count_total": 607,
+    "PlatformType": "Generic",
+    "gen_ai.usage.cache_read.input_tokens": 0
+  },
+  "status": {
+    "code": "OK"
+  }
+}
